@@ -1,0 +1,16 @@
+{
+  "name": "asktonybrown",
+  "metadata": {
+    "description": "Tony Brown's Claude Code plugin marketplace for business growth and content creation tools."
+  },
+  "owner": {
+    "name": "Tony Brown"
+  },
+  "plugins": [
+    {
+      "name": "growth-engine",
+      "source": "./plugins/growth-engine",
+      "description": "A complete 6-stage business growth system: validate your market, build your offer, craft your message, fill your funnel, create content, and scale with paid traffic."
+    }
+  ]
+}
