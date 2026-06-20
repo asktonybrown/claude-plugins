@@ -1,0 +1,19 @@
+{
+  "name": "onboarding",
+  "version": "1.1.0",
+  "description": "Client onboarding and project scaffolding. Collects company and brand information, builds a complete brand kit, stores assets in Google Drive, saves structured data to Supabase, creates Freedcamp projects, and scaffolds new Claude Code project folders with CLAUDE.md, settings.json, and selected plugins.",
+  "author": {
+    "name": "Tony Brown"
+  },
+  "keywords": [
+    "onboarding",
+    "brand-kit",
+    "brand-identity",
+    "project-scaffolder",
+    "scaffolding",
+    "claude-workspace",
+    "supabase",
+    "google-drive",
+    "freedcamp"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "model": "[MODEL]",
+  "maxTurns": [MAX_TURNS],
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Edit",
+      "Bash"
+    ],
+    "deny": []
+  },
+  "env": {
+    "SUPABASE_URL": "",
+    "SUPABASE_ANON_KEY": ""
+  }
+}

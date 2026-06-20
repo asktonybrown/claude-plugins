@@ -11,6 +11,16 @@
       "name": "growth-engine",
       "source": "./plugins/growth-engine",
       "description": "A complete 6-stage business growth system: validate your market, build your offer, craft your message, fill your funnel, create content, and scale with paid traffic."
+    },
+    {
+      "name": "core-conversion-miracle",
+      "source": "./plugins/core-conversion-miracle",
+      "description": "Build your master conversion asset — the fill-in-the-blanks system for creating the VSL, webinar, sales letter, or guide that forms the foundation of everything you sell."
+    },
+    {
+      "name": "onboarding",
+      "source": "./plugins/onboarding",
+      "description": "Client onboarding and project scaffolding — add companies, brands, brand kits, Freedcamp projects, and scaffold new Claude Code project folders with CLAUDE.md, settings.json, and selected plugins."
     }
   ]
 }
