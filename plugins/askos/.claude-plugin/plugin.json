@@ -14,27 +14,5 @@
     "provisioning",
     "ai-workforce",
     "agency"
-  ],
-  "stages": [
-    { "n": 1, "name": "provision", "title": "Provision", "router": "provision" },
-    { "n": 2, "name": "context",   "title": "Context",   "router": "context" },
-    { "n": 3, "name": "connect",   "title": "Connect",   "router": "connect" },
-    { "n": 4, "name": "equip",     "title": "Equip",     "router": "equip" },
-    { "n": 5, "name": "operate",   "title": "Operate",   "router": "operate" },
-    { "n": 6, "name": "staff",     "title": "Staff",     "router": "staff" }
-  ],
-  "crossStage": ["audit", "level-up", "tune-up"],
-  "skills": [
-    "provision", "context", "connect", "equip", "operate", "staff",
-    "audit", "level-up", "tune-up",
-    "onboard", "scaffold", "brand",
-    "browse-connectors", "browse-skills", "add-skill", "optimize",
-    "morning-brief", "brief-source-comms", "voice-writer", "tidy-downloads",
-    "onboard-daily-brief", "onboard-file-organization",
-    "wf-map", "wf-job-description", "wf-agent-build", "wf-validate", "wf-roster"
-  ],
-  "requires": {
-    "connectors": ["supabase", "google-drive"],
-    "optional": ["gmail", "google-calendar", "freedcamp", "slack"]
-  }
+  ]
 }
