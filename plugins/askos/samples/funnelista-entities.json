@@ -1,0 +1,140 @@
+{
+  "entities": [
+    {
+      "entity": "ASK - ASK Tony Brown",
+      "products": [
+        { "type": "coaching", "name": "Claude Cowork/Code 30 day", "price": null },
+        { "type": "coaching", "name": "AI Agent Development 30 days", "price": null },
+        { "type": "coaching", "name": "ASK Framework: Automation, Skills & Knowledge - 6 weeks", "price": null },
+        { "type": "event", "name": "5 Day AI Agent Challenge", "price": null },
+        { "type": "community", "name": "AI Agent Academy", "price": "$7/m" },
+        { "type": "consulting", "name": "ASK Management - MVP Development", "price": 2000 },
+        { "type": "consulting", "name": "AI Managed Agents", "price": 3500 },
+        { "type": "consulting", "name": "AI Content Creation", "price": 5000 },
+        { "type": "service", "name": "Local Real Estate Listing Videos", "price": null }
+      ]
+    },
+    {
+      "entity": "SCL - South Cobb LIVE!",
+      "products": []
+    },
+    {
+      "entity": "HOM - HometownGuide.ai, HometownVibe.com, LocalFinder.ai",
+      "products": [
+        { "type": "service", "name": "VIP Directory/Offer/Events", "price": "lead" },
+        { "type": "service", "name": "Website/Framework", "price": 97 },
+        { "type": "service", "name": "List Reactivation/Reputation Mgmt", "price": 297 },
+        { "type": "service", "name": "Content Creation", "price": 497 },
+        { "type": "service", "name": "VoiceAI", "price": 497 },
+        { "type": "event", "name": "Networking Event/EventBrite Copromotion", "price": "percentage of food/bar" }
+      ]
+    },
+    {
+      "entity": "HSG - HomeStart Group",
+      "products": [
+        { "type": "saas", "name": "Local Directory white-label", "price": null },
+        { "type": "saas", "name": "GHL Snapshot - home services, real estate", "price": null },
+        { "type": "event", "name": "GHL/Affiliate Marketing Summit - FUN Snapshot/Local Directory/Local website", "price": null },
+        { "type": "event", "name": "Real Estate Investors Summit", "price": null }
+      ]
+    },
+    {
+      "entity": "SCM - South Cobb Media",
+      "products": [
+        { "type": "service", "name": "Content Creation/VSL", "price": null },
+        { "type": "service", "name": "Paid Ads", "price": null },
+        { "type": "event", "name": "AI Content Summit", "price": null }
+      ]
+    },
+    {
+      "entity": "RRC - Race Roll Call",
+      "products": [
+        { "type": "saas", "name": "Team/Club Site/Membership Database/Map", "price": null },
+        { "type": "merch", "name": "Apparel/Catalog", "price": null },
+        { "type": "event", "name": "Endurance Summit", "price": null }
+      ]
+    },
+    {
+      "entity": "SPD - Speedurance",
+      "products": [
+        { "type": "saas", "name": "AI Multisport Training", "price": null },
+        { "type": "merch", "name": "Apparel", "price": null },
+        { "type": "service", "name": "Sponsor Package", "price": null },
+        { "type": "event", "name": "Endurance Summit", "price": null },
+        { "type": "event", "name": "Cycling Workshop", "price": null },
+        { "type": "event", "name": "Multisport Bootcamp", "price": null }
+      ]
+    },
+    {
+      "entity": "FIT - Fitniversity",
+      "products": [
+        { "type": "course", "name": "AI for Personal Trainers", "price": null },
+        { "type": "service", "name": "Fitness Marketing Snapshot", "price": null },
+        { "type": "event", "name": "Fitness Trainers Summit", "price": null }
+      ]
+    },
+    {
+      "entity": "FUN - Funnelista",
+      "products": [
+        { "type": "saas", "name": "AI Agent Taskforce", "price": null },
+        { "type": "saas", "name": "AI Funnels", "price": null },
+        { "type": "saas", "name": "AI Content Creation", "price": null }
+      ]
+    },
+    {
+      "entity": "GTE - Gather The Experts",
+      "products": [
+        { "type": "service", "name": "Speaker Package", "price": null },
+        { "type": "service", "name": "Sponsor Package", "price": null },
+        { "type": "event", "name": "Summit Ticket/VIP/Add-on Artifact", "price": null }
+      ]
+    },
+    {
+      "entity": "PDC - PlayDate Connection",
+      "products": [
+        { "type": "event", "name": "Hotel en Blanc Takeover", "price": null },
+        { "type": "event", "name": "Game night", "price": null },
+        { "type": "service", "name": "Restaurant/Event Copromotion", "price": null }
+      ]
+    },
+    {
+      "entity": "MEN - Men Are Like Houses",
+      "products": [
+        { "type": "podcast", "name": "MicroDrama", "price": null },
+        { "type": "merch", "name": "Printed Book", "price": null },
+        { "type": "event", "name": "Men's Mental Health Summit", "price": null }
+      ]
+    },
+    {
+      "entity": "MADE - Made For What You Train For",
+      "products": [
+        { "type": null, "name": "#RunClubChronicles", "price": null },
+        { "type": "merch", "name": "Apparel", "price": null },
+        { "type": "service", "name": "Sponsor Packages", "price": null },
+        { "type": "event", "name": "Adventure Seekers Summit", "price": null }
+      ]
+    },
+    {
+      "entity": "WAN - Wander Like a Queen",
+      "products": [
+        { "type": "merch", "name": "Printed Book", "price": null },
+        { "type": "course", "name": "#LuxeBlueprint", "price": null },
+        { "type": "event", "name": "Solo Travel Summit", "price": null }
+      ]
+    },
+    {
+      "entity": "BLK - BlackEroti.ca",
+      "products": [
+        { "type": "podcast", "name": "MicroDrama", "price": null },
+        { "type": "service", "name": "MicroDrama Production", "price": null },
+        { "type": "course", "name": "MicroDrama", "price": null }
+      ]
+    },
+    {
+      "entity": "PIL - Pillowtalkz Podcast",
+      "products": [
+        { "type": "event", "name": "Trina J & Adidas Virtual Tour", "price": null }
+      ]
+    }
+  ]
+}

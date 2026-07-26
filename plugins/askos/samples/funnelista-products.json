@@ -1,0 +1,106 @@
+[
+  {
+    "product_class": "content",
+    "name": "Social Media Content Creation",
+    "code": "SOC",
+    "ticket_prefix": "POD-",
+    "freedcamp_project_id": "3748429",
+    "product_type": [
+      { "name": "Social Media", "code": "SMD", "ticket_prefix": "SMD-" },
+      { "name": "YouTube", "code": "YTB", "ticket_prefix": "YTB-" },
+      { "name": "Brand Deals", "code": "BRD", "ticket_prefix": "BRD-" }
+    ]
+  },
+  {
+    "product_class": "consulting",
+    "name": "Consulting",
+    "code": "CON",
+    "ticket_prefix": "CON-",
+    "freedcamp_project_id": "3748428",
+    "product_type": []
+  },
+  {
+    "product_class": "coaching",
+    "name": "Coaching",
+    "code": "COA",
+    "ticket_prefix": "COA-",
+    "freedcamp_project_id": "3748427",
+    "product_type": [
+      { "name": "Zoom/Ecamm", "code": "ZOE", "ticket_prefix": "ZOE-" },
+      { "name": "Artifact/Intake", "code": "ARI", "ticket_prefix": "ARI-" },
+      { "name": "Freedcamp", "code": "FDC", "ticket_prefix": "FDC-" }
+    ]
+  },
+  {
+    "product_class": "event",
+    "name": "Event",
+    "code": "EVT",
+    "ticket_prefix": "EVE-",
+    "freedcamp_project_id": "3748426",
+    "product_type": [
+      { "name": "Workshop/Bootcamp", "code": "WKB", "ticket_prefix": "WKB-" },
+      { "name": "Summit", "code": "SUM", "ticket_prefix": "SUM-" },
+      { "name": "Networking/IRL", "code": "NET", "ticket_prefix": "NET-" }
+    ]
+  },
+  {
+    "product_class": "service",
+    "name": "Service",
+    "code": "SER",
+    "ticket_prefix": "SER-",
+    "freedcamp_project_id": "3748425",
+    "product_type": [
+      { "name": "In-house Service", "code": "INH", "ticket_prefix": "INH-" },
+      { "name": "Outsourced Service", "code": "OUT", "ticket_prefix": "OUT-" },
+      { "name": "Fiverr/Upwork", "code": "FUP", "ticket_prefix": "FUP-" }
+    ]
+  },
+  {
+    "product_class": "saas",
+    "name": "SaaS Application",
+    "code": "APP",
+    "ticket_prefix": "SAA-",
+    "freedcamp_project_id": "3748424",
+    "product_type": [
+      { "name": "Artifact/Framework/Intake", "code": "AFI", "ticket_prefix": "AFI-" },
+      { "name": "Admin Dashboard", "code": "ADB", "ticket_prefix": "ADB-" },
+      { "name": "API portal", "code": "API", "ticket_prefix": "API-" }
+    ]
+  },
+  {
+    "product_class": "course",
+    "name": "Courses & Digital Product",
+    "code": "DIG",
+    "ticket_prefix": "COU-",
+    "freedcamp_project_id": "3748423",
+    "product_type": [
+      { "name": "PDF/Downloadable", "code": "PDF", "ticket_prefix": "PDF-" },
+      { "name": "Course", "code": "CRS", "ticket_prefix": "CRS-" },
+      { "name": "Artifact/Framework", "code": "ARF", "ticket_prefix": "ARF-" }
+    ]
+  },
+  {
+    "product_class": "merch",
+    "name": "Merchandise & Physical",
+    "code": "MER",
+    "ticket_prefix": "MER-",
+    "freedcamp_project_id": "3748422",
+    "product_type": [
+      { "name": "Merchandise/Apparel", "code": "MAP", "ticket_prefix": "MAP-" },
+      { "name": "Printed Book", "code": "BOK", "ticket_prefix": "BOK-" },
+      { "name": "Physical Goods", "code": "PHG", "ticket_prefix": "PHG-" }
+    ]
+  },
+  {
+    "product_class": "community",
+    "name": "Affiliate & Community",
+    "code": "AFF",
+    "ticket_prefix": "AFF-",
+    "freedcamp_project_id": "3748421",
+    "product_type": [
+      { "name": "Affiliate Management", "code": "AFM", "ticket_prefix": "AFM-" },
+      { "name": "Community", "code": "COM", "ticket_prefix": "COM-" },
+      { "name": "Sponsorships", "code": "SPN", "ticket_prefix": "SPN-" }
+    ]
+  }
+]

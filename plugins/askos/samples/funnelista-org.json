@@ -1,0 +1,76 @@
+{
+  "departments": [
+    {
+      "department": "IT",
+      "code": "IT",
+      "teams": [
+        { "name": "Help Desk", "code": "HLP" },
+        { "name": "Systems/Hosting", "code": "SYS" },
+        { "name": "Application Development", "code": "APP" }
+      ]
+    },
+    {
+      "department": "RESEARCH",
+      "code": "RES",
+      "teams": [
+        { "name": "Market Research", "code": "MKR" },
+        { "name": "Keyword Research", "code": "KWR" },
+        { "name": "Competitive Research", "code": "CPR" }
+      ]
+    },
+    {
+      "department": "OPERATIONS",
+      "code": "OPS",
+      "teams": [
+        { "name": "Customer Support", "code": "CSP" },
+        { "name": "Offers", "code": "OFR" },
+        { "name": "Service Delivery", "code": "SVD" }
+      ]
+    },
+    {
+      "department": "MARKETING",
+      "code": "MKT",
+      "teams": [
+        { "name": "Email/Cold Outreach", "code": "ECO" },
+        { "name": "Funnel/Automations", "code": "FNA" },
+        { "name": "Website/Framework", "code": "WEB" }
+      ]
+    },
+    {
+      "department": "SALES/EVENTS",
+      "code": "SLE",
+      "teams": [
+        { "name": "Lead Generation/Appointment Setting", "code": "LGA" },
+        { "name": "Sales Consultations", "code": "SCN" },
+        { "name": "Events/Webinars", "code": "EVW" }
+      ]
+    },
+    {
+      "department": "SOCIAL MEDIA",
+      "code": "SOC",
+      "teams": [
+        { "name": "Blogs/Articles/Audio Podcasts", "code": "BAP" },
+        { "name": "Social Planner", "code": "SOP" },
+        { "name": "Paid Ads", "code": "PAD" }
+      ]
+    },
+    {
+      "department": "ADMINISTRATIVE",
+      "code": "ADM",
+      "teams": [
+        { "name": "Chief of Staff", "code": "COS" },
+        { "name": "Finance/Accounting", "code": "FIN" },
+        { "name": "Office Management", "code": "OFM" }
+      ]
+    },
+    {
+      "department": "LEADERSHIP",
+      "code": "LDR",
+      "teams": [
+        { "name": "Executive/Legal", "code": "EXL" },
+        { "name": "Business Development", "code": "BDV" },
+        { "name": "Special Projects", "code": "SPJ" }
+      ]
+    }
+  ]
+}

@@ -15,12 +15,17 @@
     {
       "name": "core-conversion-miracle",
       "source": "./plugins/core-conversion-miracle",
-      "description": "Build your master conversion asset — the fill-in-the-blanks system for creating the VSL, webinar, sales letter, or guide that forms the foundation of everything you sell."
+      "description": "Build your master conversion asset \u2014 the fill-in-the-blanks system for creating the VSL, webinar, sales letter, or guide that forms the foundation of everything you sell."
     },
     {
       "name": "onboarding",
       "source": "./plugins/onboarding",
-      "description": "Client onboarding and project scaffolding — add companies, brands, brand kits, Freedcamp projects, and scaffold new Claude Code project folders with CLAUDE.md, settings.json, and selected plugins."
+      "description": "Client onboarding and project scaffolding \u2014 add companies, brands, brand kits, Freedcamp projects, and scaffold new Claude Code project folders with CLAUDE.md, settings.json, and selected plugins."
+    },
+    {
+      "name": "askos",
+      "source": "./plugins/askos",
+      "description": "The AI business operating system. Provisions a client, teaches Claude the business, connects the tools, runs the daily and weekly work, and staffs the business with measurable AI employees. Six stages, 27 skills."
     }
   ]
 }
